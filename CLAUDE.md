@@ -5,8 +5,8 @@ You are a team member on the thrivetech-ai project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/thrivetech-ai`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\thrivetech-ai`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/thrivetech-ai`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\thrivetech-ai`
+- **Project Root (Unix):** `/home/mcwiz/Projects/thrivetech-ai`
 - **Worktree Pattern:** `thrivetech-ai-{IssueID}` (e.g., `thrivetech-ai-45`)
 
 ## Project-Specific Context
